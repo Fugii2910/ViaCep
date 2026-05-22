@@ -17,7 +17,7 @@ public class MyController {
     private CepService cepService;
     
     @GetMapping("/cep/{cepId}")
-    public ResponseEntity<CepDTO> buscaCep(@PathVariable String cepId) {
+    public ResponseEntity<CepDTO> buscarCep(@PathVariable String cepId) {
         
         Optional<CepDTO> optCepDTO = cepService.buscarCep(cepId);
         if (optCepDTO.isPresent()){

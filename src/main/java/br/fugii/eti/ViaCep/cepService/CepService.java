@@ -18,7 +18,7 @@ public class CepService {
 
         try {
             CepDTO result = restClient.get()
-                    .uri("/{cep})/json", cep)
+                    .uri("/{cep}/json", cep)
                     .retrieve()
                     .onStatus(HttpStatusCode::is4xxClientError,
                             (request, responde) -> {
